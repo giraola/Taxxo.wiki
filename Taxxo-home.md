@@ -27,7 +27,7 @@ Taxxo works with closed or draft genome assemblies as input files in FASTA forma
 Taxxo can be installed via Github:
 
      library(devtools) 
-     install_github('giraola/Taxxo')
+     install_github('giraola/taxxo')
 
 ## How do I use Taxxo?
 
