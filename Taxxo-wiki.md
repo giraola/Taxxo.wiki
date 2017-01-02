@@ -31,7 +31,7 @@ Taxxo can be installed via Github:
 
 ## How do I use Taxxo?
 
-A complete user manual can be found here.
+A complete user manual is being prepared and will be available soon.
 
 ## How do I cite Taxxo?
 
