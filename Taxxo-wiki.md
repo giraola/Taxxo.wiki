@@ -31,7 +31,7 @@ Taxxo can be installed via Github:
 
 ## How do I use Taxxo?
 
-A complete user manual is being prepared and will be available soon.
+A complete user manual is available [here](https://github.com/giraola/taxxo/blob/master/userguide.pdf).
 
 ## How do I cite Taxxo?
 
